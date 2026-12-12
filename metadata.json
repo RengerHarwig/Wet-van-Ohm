@@ -1,0 +1,6 @@
+{
+  "name": "De Wet van Ohm — Interactieve Simulatie",
+  "description": "Interactieve simulatie voor de Wet van Ohm: ontdek het verband tussen spanning (U), stroomsterkte (I) en weerstand (R) met een live stroomkring, waterleiding-analogie en U–I-grafiek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
